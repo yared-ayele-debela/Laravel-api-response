@@ -1,0 +1,22 @@
+{
+    "name": "yared/api-response",
+    "description": "Advanced API response formatter for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Yared\\ApiResponse\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Yared\\ApiResponse\\ApiResponseServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^9.0|^10.0|^11.0"
+    }
+}
