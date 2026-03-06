@@ -1,6 +1,7 @@
 {
     "name": "yared/api-response",
     "description": "Advanced API response formatter for Laravel",
+    "version": "1.0.1",
     "type": "library",
     "license": "MIT",
     "autoload": {
